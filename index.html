@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MyBotBox — Maintenance</title>
+  <meta name="description" content="MyBotBox is temporarily in maintenance while we ship improvements." />
+  <style>
+    :root{--bg:#0b1220;--card:#0f1b33;--text:#e8eefc;--muted:#a9b6d3;--accent:#61dafb;--accent2:#7c5cff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial; background:radial-gradient(1200px 600px at 20% 10%, #152a52 0%, var(--bg) 55%); color:var(--text);}
+    .wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+    .card{max-width:980px;width:100%;background:linear-gradient(180deg,var(--card),rgba(15,27,51,.55)); border:1px solid rgba(97,218,251,.18); border-radius:20px; padding:28px; box-shadow:0 30px 80px rgba(0,0,0,.45)}
+    .grid{display:grid;grid-template-columns:1.2fr .8fr; gap:24px; align-items:center}
+    @media (max-width:900px){.grid{grid-template-columns:1fr;}}
+    h1{margin:0 0 10px 0;font-size:40px;letter-spacing:-.02em}
+    p{margin:8px 0;color:var(--muted);font-size:16px;line-height:1.6}
+    .pill{display:inline-flex;align-items:center;gap:10px;padding:8px 12px;border-radius:999px;background:rgba(97,218,251,.10);border:1px solid rgba(97,218,251,.22); color:var(--text); font-weight:600; font-size:13px}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--accent); box-shadow:0 0 0 4px rgba(97,218,251,.15)}
+    .ctaRow{display:flex;flex-wrap:wrap; gap:10px; margin-top:16px}
+    a.btn{display:inline-flex;align-items:center;justify-content:center; padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.06); color:var(--text); text-decoration:none; font-weight:700}
+    a.btn:hover{border-color:rgba(97,218,251,.35); background:rgba(97,218,251,.08)}
+    code{background:rgba(0,0,0,.25); padding:2px 6px;border-radius:8px}
+    .sub{margin-top:14px; font-size:14px}
+    .sig{margin-top:18px; color:#cfe8ff; font-weight:700}
+
+    /* illustration */
+    .art{width:100%;max-width:340px;margin:0 auto;}
+    .art svg{width:100%;height:auto;display:block}
+    .steam{animation:float 3s ease-in-out infinite}
+    .steam:nth-child(2){animation-delay:.5s}
+    .steam:nth-child(3){animation-delay:1s}
+    @keyframes float{0%,100%{transform:translateY(0);opacity:.85}50%{transform:translateY(-10px);opacity:1}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="card">
+      <div class="grid">
+        <section>
+          <span class="pill"><span class="dot"></span> Maintenance mode — we’re cooking something great</span>
+          <h1>MyBotBox is temporarily offline.</h1>
+          <p>
+            We’re shipping upgrades and fixing DNS routing. This is a short pause to make the platform faster and more reliable.
+          </p>
+          <p class="sub">
+            If you need immediate access, use the backup endpoint: <a class="btn" href="https://mybotbox-prod.web.app" rel="noopener">mybotbox-prod.web.app</a>
+          </p>
+          <div class="ctaRow">
+            <a class="btn" href="https://status.yarlis.com" rel="noopener">Status</a>
+            <a class="btn" href="mailto:contact@yarlis.com">Contact</a>
+          </div>
+          <p class="sig">— Team Yarlis</p>
+          <p class="sub">Ref: <code>mybotbox.com</code> → GitHub Pages while DNS is being corrected.</p>
+        </section>
+
+        <aside class="art" aria-label="cooking illustration">
+          <!-- Inline SVG illustration (no external assets needed) -->
+          <svg viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="420" y2="420" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#61DAFB" stop-opacity=".35"/>
+                <stop offset="1" stop-color="#7C5CFF" stop-opacity=".25"/>
+              </linearGradient>
+              <linearGradient id="pot" x1="90" y1="210" x2="330" y2="360" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#1E335F"/>
+                <stop offset="1" stop-color="#0B1220"/>
+              </linearGradient>
+            </defs>
+
+            <circle cx="210" cy="210" r="190" fill="url(#g1)" stroke="rgba(255,255,255,.12)"/>
+
+            <!-- steam -->
+            <g class="steam" opacity=".9">
+              <path d="M165 120c-20 20 20 30 0 55" stroke="#CFE8FF" stroke-width="10" stroke-linecap="round"/>
+            </g>
+            <g class="steam" opacity=".75">
+              <path d="M210 105c-22 22 22 34 0 62" stroke="#CFE8FF" stroke-width="10" stroke-linecap="round"/>
+            </g>
+            <g class="steam" opacity=".6">
+              <path d="M255 120c-20 20 20 30 0 55" stroke="#CFE8FF" stroke-width="10" stroke-linecap="round"/>
+            </g>
+
+            <!-- pot body -->
+            <path d="M120 230h180l-18 120c-2 14-14 25-28 25H166c-14 0-26-11-28-25l-18-120Z" fill="url(#pot)" stroke="rgba(97,218,251,.35)" stroke-width="3"/>
+            <path d="M110 230c0-22 18-40 40-40h120c22 0 40 18 40 40" stroke="rgba(255,255,255,.18)" stroke-width="10" stroke-linecap="round"/>
+
+            <!-- lid -->
+            <path d="M135 205c15-30 45-50 75-50s60 20 75 50" stroke="rgba(255,255,255,.22)" stroke-width="10" stroke-linecap="round"/>
+            <path d="M150 205h120" stroke="rgba(97,218,251,.55)" stroke-width="8" stroke-linecap="round"/>
+            <path d="M205 145h10" stroke="#CFE8FF" stroke-width="14" stroke-linecap="round"/>
+
+            <!-- little sparkles -->
+            <path d="M310 150l8 8m0-8l-8 8" stroke="rgba(97,218,251,.7)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M100 155l7 7m0-7l-7 7" stroke="rgba(124,92,255,.7)" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </aside>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
